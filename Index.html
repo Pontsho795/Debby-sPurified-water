@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debby's PURIFIED WATER | We provide clean safety drinking water for the costumers</title>
+    <meta name="description" content="We supply still water in bulk to events, shops, offices and homes. Fast delivery. Order on WhatsApp.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif
+        }
+        
+        body {
+            background: #f4f9ff;
+            color: #222;
+            line-height: 1.6
+        }
+        
+        a {
+            text-decoration: none
+        }
+        
+        header {
+            background: #0077cc;
+            color: #fff;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100
+        }
+        
+        header h1 {
+            font-size: 22px
+        }
+        
+        header h1 span {
+            color: #aee6ff
+        }
+        
+        nav a {
+            color: #fff;
+            margin-left: 18px;
+            font-weight: bold;
+            font-size: 14px
+        }
+        
+        .btn {
+            background: #00c853;
+            color: #fff;
+            padding: 12px 22px;
+            border-radius: 30px;
+            font-weight: bold;
+            display: inline-block;
+            border: none;
+            cursor: pointer
+        }
+        
+        .btn-blue {
+            background: #0077cc
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #0077cc, #00b0ff);
+            color: #fff;
+            padding: 60px 5%;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            align-items: center
+        }
+        
+        .hero-text {
+            flex: 1;
+            min-width: 280px
+        }
+        
+        .hero-text h2 {
+            font-size: 42px;
+            line-height: 1.1;
+            margin-bottom: 15px
+        }
+        
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 20px;
+            opacity: .95
+        }
+        
+        .hero-card {
+            background: #fff;
+            color: #222;
+            border-radius: 20px;
+            padding: 25px;
+            flex: 1;
+            min-width: 300px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .2)
+        }
+        
+        .hero-card h3 {
+            color: #0077cc;
+            margin-bottom: 10px
+        }
+        
+        .hero-card input,
+        .hero-card select,
+        .hero-card textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ddd;
+            border-radius: 10px
+        }
+        
+        .hero-card label {
+            font-size: 13px;
+            font-weight: bold
+        }
+        
+        .section {
+            padding: 50px 5%;
+            max-width: 1200px;
+            margin: auto
+        }
+        
+        .section h2 {
+            text-align: center;
+            font-size: 32px;
+            color: #0077cc;
+            margin-bottom: 10px
+        }
+        
+        .section p.sub {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px
+        }
+        
+        .card {
+            background: #fff;
+            border-radius: 18px;
+            padding: 25px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+            text-align: center
+        }
+        
+        .card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 12px;
+            background: #e3f2fd
+        }
+        
+        .card h3 {
+            margin: 15px 0 5px;
+            color: #0077cc
+        }
+        
+        .price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #00c853;
+            margin: 10px 0
+        }
+        
+        .badge {
+            background: #e3f2fd;
+            color: #0077cc;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold
+        }
+        
+        .services {
+            background: #fff
+        }
+        
+        .service-box {
+            background: #e4e4e4;
+            border-radius: 18px;
+            padding: 30px
+        }
+        
+        .service-box h3 {
+            color: #0077cc;
+            margin-bottom: 10px
+        }
+        
+        .service-box ul {
+            margin-left: 18px
+        }
+        
+        .calculator {
+            background: #0077cc;
+            color: #fff;
+            border-radius: 20px;
+            padding: 30px
+        }
+        
+        .calculator input,
+        .calculator select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: none
+        }
+        
+        #total {
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: 10px
+        }
+        
+        footer {
+            background: #0a2a44;
+            color: #fff;
+            padding: 40px 5%;
+            text-align: center
+        }
+        
+        footer a {
+            color: #aee6ff
+        }
+        
+        .wa-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: #fff;
+            padding: 15px 20px;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, .3);
+            z-index: 200
+        }
+        
+        @media(max-width:600px) {
+            .hero-text h2 {
+                font-size: 32px
+            }
+            nav {
+                display: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>💧 Debby's <span>Purified Water</span></h1>
+        <nav>
+            <a href="#products">Products</a>
+            <a href="#bulk">Bulk & Events</a>
+            <a href="#shops">For Shops</a>
+            <a href="#order">Order</a>
+        </nav>
+        <a href="https://wa.me/27795849809" class="btn" style="background:#25D366">WhatsApp Us Now</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <span class="badge" style="background:#fff;color:#0077cc"> Gauteng • Limpopo & NationWide-Fast Delivery</span>
+            <h2>Clean Still Water.<br>Delivered To You.</h2>
+            <p>We supply still water to events, shops, offices, schools, churches & homes. From 1 case to 10,000 bottles — we deliver.</p>
+            <a href="#order" class="btn">Order Now →</a>
+            <a href="#products" class="btn" style="background:#fff;color:#0077cc;margin-left:10px">View Prices</a>
+            <p style="margin-top:20px;font-size:14px">📞 079 584 9809 &nbsp; | &nbsp; ⏰ Mon - Sat: 7am - 6pm &nbsp; | &nbsp; 🚚 Same-day delivery within 10KM in radius</p>
+        </div>
+
+        <div class="hero-card" id="order">
+            <h3>Quick Order Form</h3>
+            <p style="font-size:13px;color:#666">Fill this and we will WhatsApp you back to confirm.</p>
+            <label>Your Name</label>
+            <input type="text" id="name" placeholder="e.g. Matseke Tseke">
+            <label>Phone / WhatsApp</label>
+            <input type="tel" id="phone" placeholder="e.g. 079 123 4567">
+            <label>What do you need?</label>
+            <select id="product">
+      <option>500ml</option>
+      <option>750ml</option>
+      <option>1.5L</option>
+      <option>5L</option>
+      <option>10L</option>
+      <option>Bulk / Event Supply - Get Quote</option>
+    </select>
+            <label>Quantity (cases / bottles)</label>
+            <input type="number" id="qty" value="1" min="1">
+            <label>Delivery Address / Event Location</label>
+            <textarea id="address" rows="2" placeholder="e.g. Makhado, Louis Trichardt, next to..."></textarea>
+            <button class="btn btn-blue" style="width:100%" onclick="sendOrder()">Send Order on WhatsApp</button>
+            <p style="font-size:12px;text-align:center;margin-top:10px">No payment online - you pay on delivery / EFT</p>
+            <p>50% Deposit on every purchase</p>
+        </div>
+    </section>
+
+    <section class="section" id="products">
+        <h2>Our Products & Prices</h2>
+        <p class="sub">Still water only. Pure, sealed, and safe. Prices include VAT.</p>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=600" alt="500ml water">
+                <span class="badge">BEST SELLER</span>
+                <h3>500ml Still Water x 24</h3>
+                <p>Perfect for events, schools, offices, funerals & parties.</p>
+                <div class="price">R120 / case</div>
+                <button class="btn btn-blue" onclick="quickOrder('500ml x 24 - R120')">Order This</button>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=600" alt="500ml water">
+                <h3>500ml Still Water x 12</h3>
+                <p>Best to start a small business during hot days.</p>
+                <div class="price">R60 / case</div>
+                <button class="btn btn-blue" onclick="quickOrder('500ml x 12 - R60')">Order This</button>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=600" alt="750ml water">
+                <h3>750ml Still Water x 12</h3>
+                <p>Perfect for Catering events, weddings and sports events.</p>
+                <div class="price">R50 / case</div>
+                <button class="btn btn-blue" onclick="quickOrder('500ml x 24 - R120')">Order This</button>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?w=600" alt="1.5L water">
+                <h3>1.5L Still Water x 12</h3>
+                <p>For homes & offices. Lasts longer, less plastic.</p>
+                <div class="price">R85 / case</div>
+                <button class="btn btn-blue" onclick="quickOrder('1.5L x 12 - R85')">Order This</button>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600" alt="5L water">
+                <h3>5L Still Water x 4</h3>
+                <p>For families, kitchens & small shops.</p>
+                <div class="price">R60 / pack</div>
+                <button class="btn btn-blue" onclick="quickOrQader('5L x 4 - R60')">Order This</button>
+            </div>
+            <div class="card">
+                <h3>10l</h3>
+                <p>For offices & homes.</p>
+                <div class="price">R30</div>
+                <button class="btn btn-blue" onclick="quickOrder('10L - R30')">Order This</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section services" id="bulk">
+        <h2>Bulk Supply & Events</h2>
+        <p class="sub">Weddings, funerals, soccer tournaments, churches, graduations - LET US HANDLE IT.</p>
+        <div class="grid">
+            <div class="service-box">
+                <h3>🎉 For Events</h3>
+                <ul>
+                    <li>500ml bottles </li>
+                    <li>Delivery + (ice when requested)</li>
+                    <li>Book 3 days before for big events</li>
+                </ul>
+                <br><a href="https://wa.me/27795849809?text=Hi, I need water for an event" class="btn btn-blue">Get Event Quote</a>
+            </div>
+            <div class="service-box" id="shops">
+                <h3>🏪 For Shops & Spazas</h3>
+                <ul>
+                    <li>Wholesale price for 50+ cases</li>
+                    <li>Weekly delivery, you never run out</li>
+                </ul>
+                <br><a href="https://wa.me/27795849809?text=Hi, I own a shop and want wholesale prices" class="btn btn-blue">Become a Reseller</a>
+            </div>
+            <div class="service-box">
+                <h3>🏠 For Homes & Offices</h3>
+                <ul>
+                    <li>Monthly subscription - we deliver every week or when you need it</li>
+                    <li>10l</li>
+                    <li>Pay on delivery, EFT or Cash</li>
+                </ul>
+                <br><a href="https://wa.me/27795849809?text=Hi, I want monthly water delivery" class="btn btn-blue">Start Subscription</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="calculator">
+            <h2 style="color:#fff;text-align:left">Bulk Price Calculator</h2>
+            <p>Estimate your total before you order.</p>
+            <label>Product</label>
+            <select id="calcProduct" onchange="calc()">
+      <option value="120">500ml x 24 - R120 per case</option>
+      <option value="60">500ml x 12 - R60 per case</option>
+      <option value="50">750ml x 12 - R50 per case</option>
+      <option value="85">1.5l x 12 - R85 per case</option>
+      <option value="15">5l - R15 per bottle</option>
+      <option value="30">10l - R30 per bottle</option>
+    </select>
+            <label>How many cases?</label>
+            <input type="number" id="calcQty" value="10" min="1" oninput="calc()">
+            <div id="total">Total: R1,200</div>
+            <p style="font-size:13px;opacity:.9">Bulk discount: 50+ cases = 5% off. 100+ cases = 10% off. Delivery in town is FREE over (Certain amount).</p>
+            <button class="btn" onclick="sendCalcOrder()">Order This Amount on WhatsApp</button>
+        </div>
+    </section>
+
+    <section class="section" style="text-align:center">
+        <h2>Why Choose Us?</h2>
+        <p class="sub">✅ SABS tested water &nbsp; • &nbsp; ✅ Sealed & safe &nbsp; • &nbsp; ✅ Fast delivery &nbsp; • &nbsp; ✅ Best bulk prices</p>
+        <p><b>⭐⭐⭐⭐⭐ 4.9/5</b> - "Delivered 200 cases for our wedding on time, cold and neat." - Thabiso, Makhado<br>
+            <b>⭐⭐⭐⭐⭐ 5/5</b> - "My spaza never runs out now, they deliver every Monday." - Maria, Eltivillas</p>
+    </section>
+
+    <footer>
+        <h2>💧 Debby's Purified Water</h2>
+        <p>Gauteng, Limpopo, South Africa<br> 📞 078 992 3335 | 📧 Matseke286@gmail.com<br>
+            <a href="https://wa.me/27795849809">WhatsApp Us</a> | <a href="#">Facebook</a> | <a href="#">TikTok</a></p>
+        <p style="font-size:12px;opacity:.7;margin-top:15px">© 2025 Debby's Purified Water.</p>
+    </footer>
+
+    <a href="https://wa.me/27795849809" class="wa-float">💬 Order on WhatsApp</a>
+
+    <script>
+        function sendOrder() {
+            var name = document.getElementById('name').value;
+            var phone = document.getElementById('phone').value;
+            var product = document.getElementById('product').value;
+            var qty = document.getElementById('qty').value;
+            var address = document.getElementById('address').value;
+            var msg = "Hi PureFlow Water! New Order:%0AName: " + name + "%0APhone: " + phone + "%0AProduct: " + product + "%0AQty: " + qty + "%0AAddress: " + address;
+            window.open("https://wa.me/27795849809?text=" + msg, "_blank");
+        }
+
+        function quickOrder(p) {
+            document.getElementById('product').value = p;
+            document.getElementById('order').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        function calc() {
+            var price = parseFloat(document.getElementById('calcProduct').value);
+            var qty = parseFloat(document.getElementById('calcQty').value) || 0;
+            var total = price * qty;
+            if (qty >= 100) total = total * 0.9;
+            else if (qty >= 50) total = total * 0.95;
+            document.getElementById('total').innerText = "Total: R" + total.toLocaleString();
+        }
+
+        function sendCalcOrder() {
+            var p = document.getElementById('calcProduct').options[document.getElementById('calcProduct').selectedIndex].text;
+            var qty = document.getElementById('calcQty').value;
+            var total = document.getElementById('total').innerText;
+            window.open("https://wa.me/27795849809?text=Hi, I want to order " + qty + " x " + p + " - " + total, "_blank");
+        }
+        calc();
+    </script>
+</body>
+
+</html>
